@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rahul R</h1>
-<h3 align="center">A Computer Science Engineering student passionate about user research, design, and front-end development</h3>
+<h3 align="center">A Computer Science Engineering student passionate about Embedded Systems, Software Engineering, Artificial Intelligence and User Experience Design.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rahulr&label=Profile%20views&color=0e75b6&style=flat" alt="rahulr" /> </p>
 
@@ -26,16 +26,43 @@
 
 ## 📚 Projects
 
-### 💼 Stellaraa (Freelance)
-- Collaborated with the client to design website structure and content flow  
-- Helped align the team workflow with client expectations  
-- Delivered a responsive and visually appealing layout  
-🔗 [stellaraa.com](https://www.stellaraa.com)
+### 💧 Smart Water Tank Monitoring System
+**Arduino | Embedded Systems | GSM | IoT**
 
-### ⚖️ LawCraft (AI-based Legal Chatbot & Document Generator)
-- Designed and developed backend logic for legal document creation  
-- Streamlined payment systems and user workflows  
-- Managed database design and transactions  
+- Designed and assembled an embedded IoT prototype for monitoring water level and water quality.
+- Integrated Ultrasonic, pH, Turbidity and Temperature sensors with Arduino.
+- Implemented GSM-based SMS alerts using UART communication for overflow and poor water quality.
+- Calibrated sensor values through real-world testing to improve measurement accuracy and reliability.
+- Performed hardware integration, firmware tuning and prototype debugging.
+
+---
+
+### 🛡️ PrivacyLens (Samsung PRISM Hackathon)
+**JavaScript | Browser Extension APIs**
+
+- Developed an intelligent browser extension for automatic cookie detection and privacy analysis.
+- Classified website cookies and generated easy-to-understand privacy summaries.
+- Focused on improving user awareness of website tracking and online privacy.
+- Built as part of the Samsung PRISM Hackathon.
+
+---
+
+### 💼 Stellaraa (Freelance Web Developer)
+
+- Collaborated with the client to understand business requirements.
+- Designed website workflows and intuitive user interfaces.
+- Developed responsive web pages focused on usability and accessibility.
+
+🔗 https://www.stellaraa.com
+
+---
+
+### ⚖️ LawCraft (AI Legal Chatbot & Document Generator)
+**Python | Flask | MySQL**
+
+- Developed backend logic for an AI-powered legal chatbot and document generation platform.
+- Integrated database management for storing legal documents and user information.
+- Designed reliable backend workflows for document creation and user interactions. 
 
 ---
 
