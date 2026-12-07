@@ -33,7 +33,7 @@ Computer Science undergraduate at **PSG College of Technology (2024–2027)**. B
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/RahulR-007/RahulR-007/output/snake.svg" width="100%" alt="Silver contribution animation"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RahulR-007&amp;bg_color=121212&amp;color=cccccc&amp;line=cccccc&amp;point=ffffff&amp;hide_border=true&amp;area=true&amp;area_color=555555" width="100%" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RahulR-007&bg_color=121212&color=c0c0c0&line=c0c0c0&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 </div>
 
 ---
