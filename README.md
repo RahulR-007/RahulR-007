@@ -11,13 +11,19 @@ Computer Science undergraduate at **PSG College of Technology (2024–2027)**. B
 
 <div align="center">
 
+<a href="#02--selected-works">
 <img src="assets/project-01.svg" width="49%" alt="PrivacyLens — Browser privacy intelligence"/>
+</a>
 
+<a href="https://lawcraft-ten.vercel.app/">
 <img src="assets/project-02.svg" width="49%" alt="LawCraft — Legal AI"/>
+</a>
 
-<img src="assets/project-03.svg" width="49%" alt="Smart Water Monitoring — Embedded sensing"/>
+<a href="https://gmail3188638.autodesk360.com/g/shares/SHd38bfQT1fb47330c991faf8d40cf933bd1">
+<img src="assets/project-03.svg" width="49%" alt="Smart Water Monitoring — 3D Model"/>
+</a>
 
-<a href="https://www.stellaraa.com">
+<a href="https://stellaraa.com/">
 <img src="assets/project-04.svg" width="49%" alt="Stellaraa — Freelance web development"/>
 </a>
 
@@ -27,23 +33,17 @@ Computer Science undergraduate at **PSG College of Technology (2024–2027)**. B
 
 <div align="center">
 
+<a href="#03--technologies">
 <img alt="C" src="https://img.shields.io/badge/C-202020?style=for-the-badge&logo=c&logoColor=white"/>
-
 <img alt="Java" src="https://img.shields.io/badge/Java-202020?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
 <img alt="Python" src="https://img.shields.io/badge/Python-202020?style=for-the-badge&logo=python&logoColor=white"/>
-
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-202020?style=for-the-badge&logo=javascript&logoColor=white"/>
-
 <img alt="HTML" src="https://img.shields.io/badge/HTML-202020?style=for-the-badge&logo=html5&logoColor=white"/>
-
 <img alt="CSS" src="https://img.shields.io/badge/CSS-202020?style=for-the-badge&logo=css&logoColor=white"/>
-
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-202020?style=for-the-badge&logo=mysql&logoColor=white"/>
-
 <img alt="Flask" src="https://img.shields.io/badge/Flask-202020?style=for-the-badge&logo=flask&logoColor=white"/>
-
 <img alt="Arduino" src="https://img.shields.io/badge/Arduino-202020?style=for-the-badge&logo=arduino&logoColor=white"/>
+</a>
 
 </div>
 
